@@ -11,6 +11,7 @@ Step 1: ensure that you have an application flow json file ready.
 Step 2: create a local folder for node-red
 	e.g., 
 > mkdir /local/data/folder
+
 This folder can be empty or it can be a previous node-red application folder.  
 
 Step 3: run build.sh script in this directory:
@@ -18,6 +19,7 @@ Step 3: run build.sh script in this directory:
 
 Step 4: start node-red container and app in this directory.
 >sudo ./run.sh flow_app.json /local/data/folder/ 1880 my-nodered-image
+
 This will start the node-red application on port 1880 my-nodered-image
 If your local folder /local/data/folder is empty, the node-red app will initialise this folder with node-red files.  It will contain settings.js flow_app.json and lib/ folder.  Next time you start another container with the same directory, it will pick up whatever is in this folder.  
 
