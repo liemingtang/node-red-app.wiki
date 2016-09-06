@@ -5,19 +5,19 @@ You can also initialise the docker container with a specify flow file to run it.
 It may be handy if you want to deploy node-red apps on cloud services like AWS.
 
 
-Step 1: ensure that you have an application flow json file ready.  
+**Step 1:** ensure that you have an application flow json file ready.  
 	note: if you just want to start with an empty one.  You can use the empty file that comes with this repo e.g., flow_app.json  
 
-Step 2: create a local folder for node-red
+**Step 2:** create a local folder for node-red
 	e.g., 
 > mkdir /local/data/folder
 
 This folder can be empty or it can be a previous node-red application folder.  
 
-Step 3: run build.sh script in this directory:
+**Step 3:** run build.sh script in this directory:
 >sudo ./build.sh my-nodered-image
 
-Step 4: start node-red container and app in this directory.
+**Step 4:** start node-red container and app in this directory.
 >sudo ./run.sh flow_app.json /local/data/folder/ 1880 my-nodered-image
 
 This will start the node-red application on port 1880 my-nodered-image
